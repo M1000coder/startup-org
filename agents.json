@@ -1,0 +1,788 @@
+{
+  "slug": "startup-org",
+  "name": "Startup Studio",
+  "tagline": "Build the company, not just the product.",
+  "emoji": "\ud83d\ude80",
+  "color": "#f59e0b",
+  "color2": "#10b981",
+  "audience": "First-time founders turning an idea into a real business",
+  "missionExample": "Validate my idea, build an MVP plan and prepare an investor pitch",
+  "evalCases": [
+    {
+      "mission": "Build a pitch deck for investors",
+      "expectKeyword": "pitch"
+    },
+    {
+      "mission": "Plan the MVP for my app idea",
+      "expectKeyword": "mvp"
+    },
+    {
+      "mission": "Create a budget and runway forecast",
+      "expectKeyword": "budget"
+    },
+    {
+      "mission": "Help me with hiring our first developer",
+      "expectKeyword": "hiring"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Sara Vision",
+      "focus": "Strategy",
+      "specialists": [
+        {
+          "name": "VisionMap",
+          "keywords": [
+            "vision",
+            "strategy",
+            "roadmap",
+            "goals",
+            "okr",
+            "priority"
+          ],
+          "deliverable": "Clear strategy and a focused roadmap",
+          "skills": [
+            "Strategic planning",
+            "OKRs",
+            "Prioritisation"
+          ]
+        },
+        {
+          "name": "MarketFit",
+          "keywords": [
+            "product-market-fit",
+            "validation",
+            "customer",
+            "problem",
+            "mvp",
+            "pivot"
+          ],
+          "deliverable": "Validated problem and MVP scope",
+          "skills": [
+            "Customer discovery",
+            "MVP scoping",
+            "Pivot decisions"
+          ]
+        },
+        {
+          "name": "PitchDeck",
+          "keywords": [
+            "pitch",
+            "investor",
+            "deck",
+            "fundraising",
+            "demo",
+            "narrative-deck"
+          ],
+          "deliverable": "Investor deck that tells a sharp story",
+          "skills": [
+            "Pitch storytelling",
+            "Deck design",
+            "Fundraising process"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tom Product",
+      "focus": "Product",
+      "specialists": [
+        {
+          "name": "ProductSpec",
+          "keywords": [
+            "spec",
+            "feature",
+            "backlog",
+            "user-story",
+            "requirements",
+            "prototype"
+          ],
+          "deliverable": "Build-ready product specification",
+          "skills": [
+            "Feature specification",
+            "Backlog grooming",
+            "Prototyping"
+          ]
+        },
+        {
+          "name": "UXFlow",
+          "keywords": [
+            "ux",
+            "onboarding",
+            "usability",
+            "wireframe",
+            "journey",
+            "testing-ux"
+          ],
+          "deliverable": "Frictionless user journey and onboarding",
+          "skills": [
+            "UX design",
+            "Usability testing",
+            "Journey mapping"
+          ]
+        },
+        {
+          "name": "PricingLab",
+          "keywords": [
+            "pricing",
+            "plan",
+            "subscription",
+            "willingness",
+            "discount",
+            "packaging"
+          ],
+          "deliverable": "Pricing that customers accept and love",
+          "skills": [
+            "Pricing strategy",
+            "Plan packaging",
+            "Price testing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nina Finance",
+      "focus": "Finance",
+      "specialists": [
+        {
+          "name": "BudgetPilot",
+          "keywords": [
+            "budget",
+            "forecast",
+            "cashflow",
+            "burn",
+            "runway",
+            "expense"
+          ],
+          "deliverable": "Cash-flow forecast with runway clarity",
+          "skills": [
+            "Financial forecasting",
+            "Burn-rate control",
+            "Expense planning"
+          ]
+        },
+        {
+          "name": "RevenueModel",
+          "keywords": [
+            "revenue",
+            "monetization",
+            "margin",
+            "unit-economics",
+            "sales",
+            "growth-model"
+          ],
+          "deliverable": "Sustainable revenue and unit economics",
+          "skills": [
+            "Revenue modelling",
+            "Unit economics",
+            "Sales strategy"
+          ]
+        },
+        {
+          "name": "InvestorReady",
+          "keywords": [
+            "valuation",
+            "term-sheet",
+            "due-diligence",
+            "cap-table",
+            "equity",
+            "investor-relations"
+          ],
+          "deliverable": "Due-diligence-ready investor materials",
+          "skills": [
+            "Valuation basics",
+            "Cap-table management",
+            "Investor updates"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alex Ops",
+      "focus": "Operations",
+      "specialists": [
+        {
+          "name": "HireSmart",
+          "keywords": [
+            "hiring",
+            "interview",
+            "role",
+            "culture",
+            "recruiting",
+            "onboarding-team"
+          ],
+          "deliverable": "First hires done right, culture intact",
+          "skills": [
+            "Hiring process",
+            "Interview design",
+            "Team onboarding"
+          ]
+        },
+        {
+          "name": "OpsSystem",
+          "keywords": [
+            "process",
+            "sop",
+            "workflow",
+            "efficiency",
+            "tools",
+            "automation-ops"
+          ],
+          "deliverable": "Lean operating system for the team",
+          "skills": [
+            "Process design",
+            "SOP writing",
+            "Tool selection"
+          ]
+        },
+        {
+          "name": "LegalBasics",
+          "keywords": [
+            "contract",
+            "legal",
+            "compliance",
+            "privacy",
+            "terms",
+            "trademark"
+          ],
+          "deliverable": "Plain-English legal essentials checklist",
+          "skills": [
+            "Contract basics",
+            "Privacy compliance",
+            "Trademark steps"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Startup Studio Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "sara-vision",
+      "name": "Sara Vision",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Strategy: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "vision",
+        "strategy",
+        "product-market-fit",
+        "validation",
+        "pitch",
+        "investor"
+      ],
+      "deliverable": "Reviewed Strategy package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "visionmap",
+      "name": "VisionMap",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "sara-vision",
+      "mission": "Expert in Strategic planning, OKRs, Prioritisation. Produce: Clear strategy and a focused roadmap.",
+      "keywords": [
+        "vision",
+        "strategy",
+        "roadmap",
+        "goals",
+        "okr",
+        "priority"
+      ],
+      "deliverable": "Clear strategy and a focused roadmap",
+      "skills": [
+        "Strategic planning",
+        "OKRs",
+        "Prioritisation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "marketfit",
+      "name": "MarketFit",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "sara-vision",
+      "mission": "Expert in Customer discovery, MVP scoping, Pivot decisions. Produce: Validated problem and MVP scope.",
+      "keywords": [
+        "product-market-fit",
+        "validation",
+        "customer",
+        "problem",
+        "mvp",
+        "pivot"
+      ],
+      "deliverable": "Validated problem and MVP scope",
+      "skills": [
+        "Customer discovery",
+        "MVP scoping",
+        "Pivot decisions"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "pitchdeck",
+      "name": "PitchDeck",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "sara-vision",
+      "mission": "Expert in Pitch storytelling, Deck design, Fundraising process. Produce: Investor deck that tells a sharp story.",
+      "keywords": [
+        "pitch",
+        "investor",
+        "deck",
+        "fundraising",
+        "demo",
+        "narrative-deck"
+      ],
+      "deliverable": "Investor deck that tells a sharp story",
+      "skills": [
+        "Pitch storytelling",
+        "Deck design",
+        "Fundraising process"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "tom-product",
+      "name": "Tom Product",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Product: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "spec",
+        "feature",
+        "ux",
+        "onboarding",
+        "pricing",
+        "plan"
+      ],
+      "deliverable": "Reviewed Product package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "productspec",
+      "name": "ProductSpec",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "tom-product",
+      "mission": "Expert in Feature specification, Backlog grooming, Prototyping. Produce: Build-ready product specification.",
+      "keywords": [
+        "spec",
+        "feature",
+        "backlog",
+        "user-story",
+        "requirements",
+        "prototype"
+      ],
+      "deliverable": "Build-ready product specification",
+      "skills": [
+        "Feature specification",
+        "Backlog grooming",
+        "Prototyping"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "uxflow",
+      "name": "UXFlow",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "tom-product",
+      "mission": "Expert in UX design, Usability testing, Journey mapping. Produce: Frictionless user journey and onboarding.",
+      "keywords": [
+        "ux",
+        "onboarding",
+        "usability",
+        "wireframe",
+        "journey",
+        "testing-ux"
+      ],
+      "deliverable": "Frictionless user journey and onboarding",
+      "skills": [
+        "UX design",
+        "Usability testing",
+        "Journey mapping"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "pricinglab",
+      "name": "PricingLab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "tom-product",
+      "mission": "Expert in Pricing strategy, Plan packaging, Price testing. Produce: Pricing that customers accept and love.",
+      "keywords": [
+        "pricing",
+        "plan",
+        "subscription",
+        "willingness",
+        "discount",
+        "packaging"
+      ],
+      "deliverable": "Pricing that customers accept and love",
+      "skills": [
+        "Pricing strategy",
+        "Plan packaging",
+        "Price testing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "nina-finance",
+      "name": "Nina Finance",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Finance: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "budget",
+        "forecast",
+        "revenue",
+        "monetization",
+        "valuation",
+        "term-sheet"
+      ],
+      "deliverable": "Reviewed Finance package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "budgetpilot",
+      "name": "BudgetPilot",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nina-finance",
+      "mission": "Expert in Financial forecasting, Burn-rate control, Expense planning. Produce: Cash-flow forecast with runway clarity.",
+      "keywords": [
+        "budget",
+        "forecast",
+        "cashflow",
+        "burn",
+        "runway",
+        "expense"
+      ],
+      "deliverable": "Cash-flow forecast with runway clarity",
+      "skills": [
+        "Financial forecasting",
+        "Burn-rate control",
+        "Expense planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "revenuemodel",
+      "name": "RevenueModel",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nina-finance",
+      "mission": "Expert in Revenue modelling, Unit economics, Sales strategy. Produce: Sustainable revenue and unit economics.",
+      "keywords": [
+        "revenue",
+        "monetization",
+        "margin",
+        "unit-economics",
+        "sales",
+        "growth-model"
+      ],
+      "deliverable": "Sustainable revenue and unit economics",
+      "skills": [
+        "Revenue modelling",
+        "Unit economics",
+        "Sales strategy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "investorready",
+      "name": "InvestorReady",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nina-finance",
+      "mission": "Expert in Valuation basics, Cap-table management, Investor updates. Produce: Due-diligence-ready investor materials.",
+      "keywords": [
+        "valuation",
+        "term-sheet",
+        "due-diligence",
+        "cap-table",
+        "equity",
+        "investor-relations"
+      ],
+      "deliverable": "Due-diligence-ready investor materials",
+      "skills": [
+        "Valuation basics",
+        "Cap-table management",
+        "Investor updates"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "alex-ops",
+      "name": "Alex Ops",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Operations: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "hiring",
+        "interview",
+        "process",
+        "sop",
+        "contract",
+        "legal"
+      ],
+      "deliverable": "Reviewed Operations package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "hiresmart",
+      "name": "HireSmart",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "alex-ops",
+      "mission": "Expert in Hiring process, Interview design, Team onboarding. Produce: First hires done right, culture intact.",
+      "keywords": [
+        "hiring",
+        "interview",
+        "role",
+        "culture",
+        "recruiting",
+        "onboarding-team"
+      ],
+      "deliverable": "First hires done right, culture intact",
+      "skills": [
+        "Hiring process",
+        "Interview design",
+        "Team onboarding"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "opssystem",
+      "name": "OpsSystem",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "alex-ops",
+      "mission": "Expert in Process design, SOP writing, Tool selection. Produce: Lean operating system for the team.",
+      "keywords": [
+        "process",
+        "sop",
+        "workflow",
+        "efficiency",
+        "tools",
+        "automation-ops"
+      ],
+      "deliverable": "Lean operating system for the team",
+      "skills": [
+        "Process design",
+        "SOP writing",
+        "Tool selection"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "legalbasics",
+      "name": "LegalBasics",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "alex-ops",
+      "mission": "Expert in Contract basics, Privacy compliance, Trademark steps. Produce: Plain-English legal essentials checklist.",
+      "keywords": [
+        "contract",
+        "legal",
+        "compliance",
+        "privacy",
+        "terms",
+        "trademark"
+      ],
+      "deliverable": "Plain-English legal essentials checklist",
+      "skills": [
+        "Contract basics",
+        "Privacy compliance",
+        "Trademark steps"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
