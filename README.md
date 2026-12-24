@@ -2,7 +2,10 @@
 
 ![Startup Studio hero](assets/hero.svg)
 
-**Build the company, not just the product.**
+**Build the company, not just the product: vision, product, pricing and pitch separated.**
+
+> Proof: 19 named agents from VisionMap to PricingLab, a Verifier on claims/numbers, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
